@@ -1,0 +1,221 @@
+.table-container {
+    margin-right: 80px;
+    margin-left: 80px;
+    background: #FDFFFC;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border: 2px solid #2EC4B6;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 18px;
+}
+
+thead {
+    background: linear-gradient(135deg, #2EC4B6, #2bb9ab);
+    color: #FDFFFC;
+}
+
+th {
+    padding: 20px 15px;
+    text-align: left;
+    font-weight: 800;
+    font-size: 1.1em;
+    border-bottom: 3px solid #239289;
+}
+
+tbody tr {
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(46, 196, 182, 0.2);
+}
+
+tbody tr:hover {
+    background: rgba(46, 196, 182, 0.1);
+    transform: scale(1.02);
+    box-shadow: 0 4px 15px rgba(46, 196, 182, 0.2);
+}
+
+td {
+    padding: 18px 15px;
+    color: #011627;
+    vertical-align: top;
+}
+
+.artist-name {
+    font-weight: 800;
+    color: #2EC4B6;
+    font-size: 1.1em;
+}
+
+.song-title {
+    font-weight: 600;
+    color: #011627;
+    margin-bottom: 5px;
+}
+
+.album-info {
+    font-size: 0.9em;
+    color: #666;
+    font-style: italic;
+}
+
+.decade {
+    background: #2EC4B6;
+    color: #FDFFFC;
+    padding: 8px 12px;
+    border-radius: 15px;
+    font-weight: 800;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.impact {
+    line-height: 1.4;
+}
+
+.why-classic {
+    line-height: 1.4;
+}
+
+.why-classic::first-letter {
+    color: #2EC4B6;
+    font-weight: bolder;
+    font-size: 1.2em;
+}
+
+/* Animación de entrada */
+tbody tr {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+tbody tr:nth-child(1) { animation-delay: 0.1s; }
+tbody tr:nth-child(2) { animation-delay: 0.2s; }
+tbody tr:nth-child(3) { animation-delay: 0.3s; }
+tbody tr:nth-child(4) { animation-delay: 0.4s; }
+tbody tr:nth-child(5) { animation-delay: 0.5s; }
+tbody tr:nth-child(6) { animation-delay: 0.6s; }
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tablets y pantallas medianas */
+@media screen and (max-width: 1024px) {
+    .table-container {
+        margin-right: 40px;
+        margin-left: 40px;
+    }
+    
+    table {
+        font-size: 16px;
+    }
+    
+    th {
+        padding: 15px 12px;
+        font-size: 1em;
+    }
+    
+    td {
+        padding: 15px 12px;
+    }
+    
+    video {
+        height: 300px;
+        width: auto;
+        max-width: 90%;
+    }
+}
+
+/* Móviles y pantallas pequeñas */
+@media screen and (max-width: 768px) {
+    .table-container {
+        margin-right: 20px;
+        margin-left: 20px;
+        overflow-x: auto;
+    }
+    
+    /* Hacer la tabla scrolleable horizontalmente */
+    table {
+        min-width: 600px;
+        font-size: 14px;
+    }
+    
+    th {
+        padding: 12px 10px;
+        font-size: 0.9em;
+    }
+    
+    td {
+        padding: 12px 10px;
+    }
+    
+    .artist-name {
+        font-size: 1em;
+    }
+    
+    .song-title {
+        font-size: 0.95em;
+    }
+    
+    .album-info {
+        font-size: 0.85em;
+    }
+    
+    .decade {
+        padding: 6px 10px;
+        font-size: 0.85em;
+    }
+    
+    /* Video responsive */
+    video {
+        height: auto;
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    /* Audio responsive */
+    audio {
+        width: 90%;
+        max-width: 500px;
+    }
+    
+    /* Ajustar hover en móvil */
+    tbody tr:hover {
+        transform: scale(1);
+    }
+}
+
+/* Móviles muy pequeños */
+@media screen and (max-width: 480px) {
+    .table-container {
+        margin-right: 10px;
+        margin-left: 10px;
+    }
+    
+    table {
+        font-size: 12px;
+    }
+    
+    th {
+        padding: 10px 8px;
+    }
+    
+    td {
+        padding: 10px 8px;
+    }
+    
+    audio {
+        width: 100%;
+        max-width: 100%;
+    }
+}

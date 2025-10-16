@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disco Aerial</title>
+
+    <link rel="stylesheet" href="style/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+        <header id="nav-bar">
+    <!-- Checkbox oculto para controlar el menú -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    
+    <div class="nav-bar-item">
+        <h1><a href="index.html">Disco Aerial</a></h1>
+    </div>
+    
+    <!-- Label que funciona como botón hamburguesa -->
+    <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+    
+    <nav class="nav-bar-item-text">
+        <ul>
+            <li>
+                <input type="checkbox" id="submenu-1" class="submenu-toggle">
+                <label for="submenu-1" class="nav-bar-link submenu-label">Recomendaciones</label>
+                <ul>
+                    <li>
+                        <input type="checkbox" id="submenu-1-1" class="submenu-toggle">
+                        <label for="submenu-1-1" class="nav-bar-link submenu-label">Semanales</label>
+                        <ul>
+                            <li><a class="nav-bar-link" href="recomendationsWA.html">Artista</a></li>
+                            <li><a class="nav-bar-link" href="recomendationsWB.html">Banda</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="submenu-1-2" class="submenu-toggle">
+                        <label for="submenu-1-2" class="nav-bar-link submenu-label">Diarias</label>
+                        <ul>
+                            <li><a class="nav-bar-link" href="recomendationsDA.html">Artista</a></li>
+                            <li><a class="nav-bar-link" href="recomendationsDB.html">Banda</a></li>
+                        </ul>
+                    </li>    
+                </ul>
+            </li>
+
+            <li>
+                <input type="checkbox" id="submenu-2" class="submenu-toggle">
+                <label for="submenu-2" class="nav-bar-link submenu-label">Clásicos</label>
+                <ul>
+                    <li><a class="nav-bar-link" href="clasicos.html">Tabla y Evento</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a class="nav-bar-link" href="contact.html">Contacto</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+    <br><br>
+
+    <section class="week-section">
+        <br>
+
+        <h2>Recomendaciónes Diarias</h2>
+
+        <br><br><br><br>
+
+        <p class="week-indicator">
+            Día 253, 2025<br><br>Esta día te ponemos a disposición un listado amplio de música, para todos los gustos.
+        </p>
+
+        <br><br><br><br>
+
+        <div>
+            <div class="week-row-l">
+                <a href="https://music.youtube.com/playlist?list=PL72h3b4nrSSJKDqh7KLXcNDpCKHmyDy7D&si=auP7v67lBTXlg1Jo" class="week-playlist" target="_blank"><img src="img/link.png" alt="" height="12" width="12"> Playlist</a><br><br><br>
+                <img class="week-playlist-img" src="img/17469800711965647748.jpg" alt="Recomendación Diaria" height="300" width="300">
+            </div>
+            <div class="week-row-r">
+                <a href="https://music.youtube.com/playlist?list=PL72h3b4nrSSLid3Hr0MUXBPJfO7NOsbIR&si=cTdzYe3hNQZV9_SD" class="week-playlist" target="_blank"><img src="img/link.png" alt="" height="12" width="12"> Playlist</a><br><br><br>
+                <img class="week-playlist-img" src="img/15177774617265364487.jpg" alt="Recomendación Diaria" height="300" width="300">
+            </div>
+            <div style="clear: both;"></div>
+        </div> 
+
+        <br><br><br><br>
+
+        <div>
+            <p>Todas las playlist son escuchadas por nuestro equipo.</p>
+        </div>
+
+        </section>
+
+        <br><br><br><br>
+
+    <footer id="footer-general">
+        <div class="footer-item">
+            <center>
+                <pre>Desarrollado por <strong>NitoLabs © Copyright 2025.</strong></pre>
+            </center>
+        </div>
+    </footer>
+
+</body>
+</html>

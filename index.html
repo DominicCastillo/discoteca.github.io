@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disco Aerial</title>
+
+    <link rel="stylesheet" href="style/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header id="nav-bar">
+    <!-- Checkbox oculto para controlar el menú -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    
+    <div class="nav-bar-item">
+        <h1><a href="index.html">Disco Aerial</a></h1>
+    </div>
+    
+    <!-- Label que funciona como botón hamburguesa -->
+    <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+    
+    <nav class="nav-bar-item-text">
+        <ul>
+            <li>
+                <input type="checkbox" id="submenu-1" class="submenu-toggle">
+                <label for="submenu-1" class="nav-bar-link submenu-label">Recomendaciones</label>
+                <ul>
+                    <li>
+                        <input type="checkbox" id="submenu-1-1" class="submenu-toggle">
+                        <label for="submenu-1-1" class="nav-bar-link submenu-label">Semanales</label>
+                        <ul>
+                            <li><a class="nav-bar-link" href="recomendationsWA.html">Artista</a></li>
+                            <li><a class="nav-bar-link" href="recomendationsWB.html">Banda</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="submenu-1-2" class="submenu-toggle">
+                        <label for="submenu-1-2" class="nav-bar-link submenu-label">Diarias</label>
+                        <ul>
+                            <li><a class="nav-bar-link" href="recomendationsDA.html">Artista</a></li>
+                            <li><a class="nav-bar-link" href="recomendationsDB.html">Banda</a></li>
+                        </ul>
+                    </li>    
+                </ul>
+            </li>
+
+            <li>
+                <input type="checkbox" id="submenu-2" class="submenu-toggle">
+                <label for="submenu-2" class="nav-bar-link submenu-label">Clásicos</label>
+                <ul>
+                    <li><a class="nav-bar-link" href="clasicos.html">Tabla y Evento</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a class="nav-bar-link" href="contact.html">Contacto</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+
+    <br><br>
+
+    <section>
+        <h2>Idea de la Disco</h2>
+
+        <p class="index-p">La idea de la Disco Aerial surge del deseo de compartir el arte más fascinante: la música. Ya sea rock, metal, pop u otros géneros, la música es arte.</p>
+    </section>
+    <section>
+        <h2>¿Como funciona la Disco?</h2>
+
+        <p class="index-p">El funcionamiento es simple: escuchamos música durante una semana y, al final, te daremos las recomendaciones de la semana. Además, puedes participar enviándonos tus sugerencias por los medios oficiales, y posiblemente tus recomendaciones serán agregadas.</p>
+    </section>
+    <br><br>
+
+    <section>
+        <div class="container">
+        <h2>Géneros Musicales que presentamos</h2>
+        <br>
+        <dl class="deflist">
+            <dt><h2>Rock</h2></dt>
+            <dd><p class="index-p">Género musical caracterizado por el uso prominente de guitarras eléctricas, bajo y batería. Surgió en los años 50 y se caracteriza por ritmos enérgicos y melodías pegadizas.</p></dd>
+            
+            <dt><h2>Pop</h2></dt>
+            <dd><p class="index-p">Música popular diseñada para atraer al público general. Se caracteriza por melodías simples, estructuras de canciones accesibles y producción comercial pulida.</p></dd>
+            
+            <dt><h2>Jazz</h2></dt>
+            <dd><p class="index-p">Género musical que se originó en las comunidades afroamericanas de Nueva Orleans. Se caracteriza por la improvisación, ritmos complejos y armonías sofisticadas.</p></dd>
+            
+            <dt><h2>Blues</h2></dt>
+            <dd><p class="index-p">Género musical que expresa tristeza o melancolía. Utiliza escalas específicas (escala blues) y a menudo sigue una progresión armónica de 12 compases.</p></dd>
+            
+            <dt><h2>Country</h2></dt>
+            <dd><p class="index-p">Género musical estadounidense que mezcla elementos del folk, blues y música hillbilly. Se caracteriza por letras narrativas y el uso de instrumentos como la guitarra acústica y el banjo.</p></dd>
+        </dl>
+        </div>
+    </section>
+
+    
+
+    <section>
+        <h2>Artistas preferidos por la Disco</h2>
+        
+        <div class="gallery-container">
+            <ul class="image-list">
+                <li class="image-item">
+                    <div class="image-container">
+                        <img src="img/josejose.jpg" alt="Jose Jose">
+                        <div class="image-overlay">
+                            <div class="overlay-text">El Príncipe de la Canción</div>
+                        </div>
+                    </div>
+                    <div class="image-info">
+                        <div class="image-title">José José</div>
+                    </div>
+                </li>
+                
+                <li class="image-item">
+                    <div class="image-container">
+                        <img src="img/luismiguel.jpg" alt="Luis Miguel">
+                        <div class="image-overlay">
+                            <div class="overlay-text">El Sol de México</div>
+                        </div>
+                    </div>
+                    <div class="image-info">
+                        <div class="image-title">Luis Miguel</div>
+                    </div>
+                </li>
+                
+                <li class="image-item">
+                    <div class="image-container">
+                        <img src="img/miguelbose.jpg" alt="Miguel Bosé">
+                        <div class="image-overlay">
+                            <div class="overlay-text">El Chico de Oro</div>
+                        </div>
+                    </div>
+                    <div class="image-info">
+                        <div class="image-title">Miguel Bosé</div>
+                    </div>
+                </li>
+            
+            </ul>
+        </div>
+    </section>
+
+    <footer id="footer-general">
+        <div class="footer-item">
+            <center>
+                <pre>Desarrollado por <strong>NitoLabs © Copyright 2025.</strong></pre>
+            </center>
+        </div>
+    </footer>
+
+</body>
+</html>

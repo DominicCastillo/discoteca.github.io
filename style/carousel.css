@@ -1,0 +1,306 @@
+.carousel-container {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    overflow: hidden;
+}
+
+/* Ocultar los radio buttons */
+.carousel-container input[type="radio"] {
+    display: none;
+}
+
+/* Wrapper del carrusel */
+.carousel-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Contenedor de las slides */
+.carousel-slides {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.645, 0.045, 0.355, 1);
+    width: 500%;
+}
+
+/* Cada slide individual */
+.carousel-slide {
+    min-width: 20%;
+    position: relative;
+}
+
+/* Contenido de la slide */
+.slide-content {
+    position: relative;
+    background: #FDFFFC;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 3px solid #2EC4B6;
+}
+
+.slide-content img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Información de la slide */
+.slide-info {
+    padding: 30px;
+    background: linear-gradient(to top, #FDFFFC 0%, #FDFFFC 100%);
+}
+
+.slide-info h3 {
+    color: #011627;
+    font-size: 2em;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+}
+
+.slide-artist {
+    color: #2EC4B6;
+    font-size: 1.4em;
+    font-weight: 700;
+    margin: 0 0 15px 0;
+}
+
+.slide-description {
+    color: #011627;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.slide-description::first-letter {
+    color: #2EC4B6;
+    font-weight: bolder;
+    font-size: 1.3em;
+}
+
+/* ============================================
+   CONTROLES DE NAVEGACIÓN - DOTS
+   ============================================ */
+
+.carousel-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.control-dot {
+    width: 15px;
+    height: 15px;
+    background: #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.control-dot:hover {
+    background: #2EC4B6;
+    transform: scale(1.2);
+}
+
+/* Dot activo */
+#slide1:checked ~ .carousel-controls label[for="slide1"],
+#slide2:checked ~ .carousel-controls label[for="slide2"],
+#slide3:checked ~ .carousel-controls label[for="slide3"],
+#slide4:checked ~ .carousel-controls label[for="slide4"],
+#slide5:checked ~ .carousel-controls label[for="slide5"] {
+    background: #2EC4B6;
+    width: 35px;
+    border-radius: 10px;
+    border-color: #239289;
+}
+
+/* ============================================
+   FLECHAS DE NAVEGACIÓN
+   ============================================ */
+
+.carousel-arrows {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+    pointer-events: none;
+}
+
+.arrow {
+    background: rgba(46, 196, 182, 0.9);
+    color: #FDFFFC;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5em;
+    font-weight: 800;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    pointer-events: all;
+    user-select: none;
+}
+
+.arrow:hover {
+    background: #2EC4B6;
+    transform: scale(1.1);
+    box-shadow: 0 5px 20px rgba(46, 196, 182, 0.5);
+}
+
+/* ============================================
+   LÓGICA DEL CARRUSEL CON CSS
+   ============================================ */
+
+/* Slide 1 activo */
+#slide1:checked ~ .carousel-wrapper .carousel-slides {
+    transform: translateX(0%);
+}
+#slide1:checked ~ .carousel-arrows .arrow-prev[for="slide5"] { display: flex; }
+#slide1:checked ~ .carousel-arrows .arrow-next[for="slide2"] { display: flex; }
+
+/* Slide 2 activo */
+#slide2:checked ~ .carousel-wrapper .carousel-slides {
+    transform: translateX(-20%);
+}
+#slide2:checked ~ .carousel-arrows .arrow-prev[for="slide1"] { display: flex; }
+#slide2:checked ~ .carousel-arrows .arrow-next[for="slide3"] { display: flex; }
+
+/* Slide 3 activo */
+#slide3:checked ~ .carousel-wrapper .carousel-slides {
+    transform: translateX(-40%);
+}
+#slide3:checked ~ .carousel-arrows .arrow-prev[for="slide2"] { display: flex; }
+#slide3:checked ~ .carousel-arrows .arrow-next[for="slide4"] { display: flex; }
+
+/* Slide 4 activo */
+#slide4:checked ~ .carousel-wrapper .carousel-slides {
+    transform: translateX(-60%);
+}
+#slide4:checked ~ .carousel-arrows .arrow-prev[for="slide3"] { display: flex; }
+#slide4:checked ~ .carousel-arrows .arrow-next[for="slide5"] { display: flex; }
+
+/* Slide 5 activo */
+#slide5:checked ~ .carousel-wrapper .carousel-slides {
+    transform: translateX(-80%);
+}
+#slide5:checked ~ .carousel-arrows .arrow-prev[for="slide4"] { display: flex; }
+#slide5:checked ~ .carousel-arrows .arrow-next[for="slide1"] { display: flex; }
+
+/* Ocultar todas las flechas por defecto */
+.arrow {
+    display: none;
+}
+
+/* ============================================
+   RESPONSIVE DEL CARRUSEL
+   ============================================ */
+
+@media screen and (max-width: 1024px) {
+    .carousel-container {
+        padding: 30px 15px;
+    }
+    
+    .slide-content img {
+        height: 400px;
+    }
+    
+    .slide-info {
+        padding: 25px;
+    }
+    
+    .slide-info h3 {
+        font-size: 1.7em;
+    }
+    
+    .slide-artist {
+        font-size: 1.2em;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .carousel-container {
+        padding: 20px 10px;
+    }
+    
+    .slide-content img {
+        height: 300px;
+    }
+    
+    .slide-info {
+        padding: 20px;
+    }
+    
+    .slide-info h3 {
+        font-size: 1.5em;
+    }
+    
+    .slide-artist {
+        font-size: 1.1em;
+    }
+    
+    .slide-description {
+        font-size: 16px;
+    }
+    
+    .arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 2em;
+    }
+    
+    .control-dot {
+        width: 12px;
+        height: 12px;
+    }
+    
+    #slide1:checked ~ .carousel-controls label[for="slide1"],
+    #slide2:checked ~ .carousel-controls label[for="slide2"],
+    #slide3:checked ~ .carousel-controls label[for="slide3"],
+    #slide4:checked ~ .carousel-controls label[for="slide4"],
+    #slide5:checked ~ .carousel-controls label[for="slide5"] {
+        width: 28px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .slide-content img {
+        height: 250px;
+    }
+    
+    .slide-info {
+        padding: 15px;
+    }
+    
+    .slide-info h3 {
+        font-size: 1.3em;
+    }
+    
+    .slide-artist {
+        font-size: 1em;
+    }
+    
+    .slide-description {
+        font-size: 14px;
+    }
+    
+    .arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 1.8em;
+    }
+    
+    .carousel-arrows {
+        padding: 0 5px;
+    }
+}

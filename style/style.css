@@ -1,0 +1,640 @@
+*{
+    padding: none;
+    margin: none;
+    font-family: Inter;
+}
+
+body{
+    background: #FDFFFC;
+}
+
+a{
+    text-decoration: none;
+    font-weight: 800;
+    color: #FDFFFC;
+}
+
+h1{
+    font-size: 2.5em;
+}
+
+h2{
+    color: #011627;
+    font-size: 2.5em;
+}
+
+p{
+    color: #011627;
+    font-size: 22px;
+}
+
+.index-p::first-letter{
+    text-align: justify;
+    color: #2EC4B6;
+    font-weight: bolder;
+    
+}
+
+.week-indicator::first-line{
+    color: #2EC4B6;
+    font-style: italic;
+}
+
+section{
+    padding: 60px;
+}
+
+#footer-general{
+    padding-right: 50px;
+    padding-left: 50px;
+    padding-bottom: 25px;
+}
+
+.footer-exception{
+    padding-right: 50px;
+    padding-left: 50px;
+    padding-bottom: 10px;
+}
+
+#nav-bar{
+    background-color: #2bb9ab;
+    color: #FDFFFC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 160px;
+    padding-right: 50px;
+    padding-left: 50px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.nav-bar-item-text{
+    margin-right: 60px;
+    position: relative;
+}
+
+.nav-bar-link{
+    margin-right: 20px;
+    color: #FDFFFC;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.nav-bar-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/*Multinivel*/
+.nav-bar-item-text ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+/*Primer nivel*/
+.nav-bar-item-text > ul {
+    display: flex;
+    align-items: center;
+}
+
+.nav-bar-item-text > ul > li {
+    position: relative;
+    margin-right: 30px;
+}
+
+/*Segundo nivel*/
+.nav-bar-item-text ul ul {
+    position: absolute;
+    top: 90%;
+    left: 0;
+    background-color: #239289;
+    min-width: 200px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    display: none;
+    z-index: 1000;
+    padding: 10px 0;
+    margin-top: 5px;
+}
+
+.nav-bar-item-text ul ul li {
+    position: relative;
+    width: 100%;
+}
+
+.nav-bar-item-text ul ul .nav-bar-link {
+    padding: 12px 20px;
+    border-radius: 12px;
+    margin: 0;
+}
+
+.nav-bar-item-text ul ul .nav-bar-link:hover {
+    background-color: #1e7a72;
+}
+
+/*Tercer nivel*/
+.nav-bar-item-text ul ul ul {
+    position: absolute;
+    top: 0;
+    left: 90%;
+    margin-top: 0;
+    margin-left: 10px;
+}
+
+/*Submenu > hover*/
+.nav-bar-item-text li:hover > ul {
+    display: block;
+}
+
+
+
+.week-section{
+    align-items: center;
+    text-align: center;
+}
+
+.week-playlist:link{
+    color: #011627;
+}
+
+.week-playlist:visited{
+    color: green;
+}
+
+.week-playlist-img{
+    border-radius: 25px;
+}
+
+.roar{
+    border: 1px solid black;
+}
+
+.week-row-l{
+    float: left;
+    margin-left: 250px;
+}
+
+.week-row-r{
+    float: right;
+    margin-right: 250px;
+}
+
+.contact{
+    margin-right: 120px;
+    margin-left: 120px;
+    padding: 60px;
+    border: 2px;
+    border-style: solid;
+    border-radius: 20px;
+    border-color: #2EC4B6;
+    text-align: center;
+}
+
+.deflist{
+    margin-right: 80px;
+    margin-left: 80px;
+}
+
+
+.gallery-container {
+    margin-right: 80px;
+    margin-left: 80px;
+}
+
+.image-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.image-item {
+    background: #FDFFFC;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    border: 2px solid transparent;
+}
+
+.image-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(46, 196, 182, 0.3);
+    border-color: #2EC4B6;
+}
+
+.image-container {
+    position: relative;
+    overflow: hidden;
+    height: 250px;
+}
+
+.image-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    display: block;
+}
+
+.image-item:hover img {
+    transform: scale(1.1);
+}
+
+.image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(46, 196, 182, 0.8), rgba(43, 185, 171, 0.8));
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-item:hover .image-overlay {
+    opacity: 1;
+}
+
+.overlay-text {
+    color: #FDFFFC;
+    font-weight: 800;
+    font-size: 1.2em;
+    text-align: center;
+    transform: translateY(20px);
+    transition: transform 0.4s ease;
+}
+
+.image-item:hover .overlay-text {
+    transform: translateY(0);
+}
+
+.image-info {
+    padding: 25px;
+    text-align: center;
+}
+
+.image-title {
+    color: #011627;
+    font-size: 1.4em;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.image-description {
+    color: #011627;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.image-description::first-letter {
+    color: #2EC4B6;
+    font-weight: bolder;
+    font-size: 1.2em;
+}
+
+/*Animación de entrada*/
+.image-item {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.image-item:nth-child(1) { animation-delay: 0.1s; }
+.image-item:nth-child(2) { animation-delay: 0.2s; }
+.image-item:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* ============================================
+   CHECKBOX OCULTO Y BOTÓN HAMBURGUESA
+   ============================================ */
+.menu-toggle,
+.submenu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1001;
+}
+
+.hamburger span {
+    width: 30px;
+    height: 3px;
+    background-color: #FDFFFC;
+    margin: 4px 0;
+    transition: 0.4s;
+    border-radius: 3px;
+}
+
+/* Animación hamburguesa a X cuando está activo */
+.menu-toggle:checked + .nav-bar-item + .hamburger span:nth-child(1) {
+    transform: rotate(-45deg) translate(-6px, 6px);
+}
+
+.menu-toggle:checked + .nav-bar-item + .hamburger span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle:checked + .nav-bar-item + .hamburger span:nth-child(3) {
+    transform: rotate(45deg) translate(-6px, -6px);
+}
+
+/* ============================================
+   MEDIA QUERIES - RESPONSIVE
+   ============================================ */
+
+/* Tablets y pantallas medianas */
+@media screen and (max-width: 1024px) {
+    section {
+        padding: 40px 30px;
+    }
+    
+    .deflist,
+    .gallery-container {
+        margin-right: 40px;
+        margin-left: 40px;
+    }
+    
+    .contact {
+        margin-right: 60px;
+        margin-left: 60px;
+        padding: 40px;
+    }
+    
+    .week-row-l {
+        margin-left: 100px;
+    }
+    
+    .week-row-r {
+        margin-right: 100px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+    
+    h2 {
+        font-size: 2em;
+    }
+
+}
+
+/* Móviles y pantallas pequeñas */
+@media screen and (max-width: 768px) {
+    /* Header responsive */
+    #nav-bar {
+        height: auto;
+        padding: 20px 30px;
+        flex-wrap: wrap;
+        position: relative;
+    }
+    
+    .nav-bar-item h1 {
+        font-size: 1.8em;
+    }
+    
+    /* Mostrar hamburguesa */
+    .hamburger {
+        display: flex;
+    }
+    
+    /* Ocultar menú por defecto en móvil */
+    .nav-bar-item-text {
+        display: none;
+        width: 100%;
+        margin: 0;
+        padding-top: 20px;
+        animation: slideDown 0.3s ease;
+    }
+    
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    /* Mostrar menú cuando checkbox está activo */
+    .menu-toggle:checked ~ .nav-bar-item-text {
+        display: block;
+    }
+    
+    /* Menú vertical en móvil */
+    .nav-bar-item-text > ul {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .nav-bar-item-text > ul > li {
+        width: 100%;
+        margin: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    
+    .nav-bar-item-text > ul > li:last-child {
+        border-bottom: none;
+    }
+    
+    /* Links y labels principales */
+    .nav-bar-item-text > ul > li > .nav-bar-link,
+    .nav-bar-item-text > ul > li > .submenu-label {
+        font-size: 18px;
+        font-weight: 700;
+        padding: 16px 20px;
+    }
+    
+    /* Labels que actúan como links en móvil */
+    .submenu-label {
+        cursor: pointer;
+        position: relative;
+        display: block;
+        transition: background-color 0.3s ease, padding-left 0.3s ease;
+    }
+    
+    .submenu-label:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        padding-left: 25px;
+    }
+    
+    /* Submenús en móvil - ocultos por defecto */
+    .nav-bar-item-text ul ul {
+        position: static;
+        display: none;
+        background-color: rgba(30, 122, 114, 0.5);
+        box-shadow: none;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+    
+    /* Mostrar submenú cuando checkbox está activo */
+    .submenu-toggle:checked ~ ul {
+        display: block;
+    }
+    
+    /* Segundo nivel */
+    .nav-bar-item-text ul ul .nav-bar-link,
+    .nav-bar-item-text ul ul .submenu-label {
+        padding: 14px 20px 14px 40px;
+        font-size: 16px;
+        font-weight: 600;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    
+    .nav-bar-item-text ul ul li:last-child > .nav-bar-link,
+    .nav-bar-item-text ul ul li:last-child > .submenu-label {
+        border-bottom: none;
+    }
+    
+    /* Tercer nivel - IMPORTANTE: también position static */
+    .nav-bar-item-text ul ul ul {
+        position: static;
+        background-color: rgba(23, 97, 90, 0.6);
+        display: none;
+    }
+    
+    /* Mostrar tercer nivel cuando su checkbox está activo */
+    .nav-bar-item-text ul ul .submenu-toggle:checked ~ ul {
+        display: block;
+    }
+    
+    .nav-bar-item-text ul ul ul .nav-bar-link {
+        padding: 12px 20px 12px 40px;
+        font-size: 15px;
+        font-weight: 500;
+    }
+    
+    /* Hover effects mejorados */
+    .nav-bar-item-text .nav-bar-link:hover {
+        background-color: rgba(255, 255, 255, 0.15);
+        padding-left: 25px;
+    }
+    
+    .nav-bar-item-text ul ul .nav-bar-link:hover {
+        padding-left: 45px;
+    }
+    
+    .nav-bar-item-text ul ul ul .nav-bar-link:hover {
+        padding-left: 45px;
+    }
+    
+    /* Secciones */
+    section {
+        padding: 30px 20px;
+    }
+    
+    .deflist,
+    .gallery-container {
+        margin-right: 0;
+        margin-left: 0;
+    }
+    
+    .contact {
+        margin-right: 20px;
+        margin-left: 20px;
+        padding: 30px 20px;
+    }
+    
+    /* Galería de imágenes */
+    .image-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    /* Week rows */
+    .week-row-l,
+    .week-row-r {
+        float: none;
+        margin: 20px auto;
+        max-width: 90%;
+    }
+    
+    /* Footer */
+    #footer-general,
+    .footer-exception {
+        padding: 20px;
+    }
+    
+    /* Tipografía */
+    h1 {
+        font-size: 1.5em;
+    }
+    
+    h2 {
+        font-size: 1.8em;
+    }
+    
+    p {
+        font-size: 18px;
+    }
+
+    
+
+}
+
+/* Móviles muy pequeños */
+@media screen and (max-width: 480px) {
+    #nav-bar {
+        padding: 15px 20px;
+    }
+    
+    .nav-bar-item h1 {
+        font-size: 1.5em;
+    }
+    
+    section {
+        padding: 20px 15px;
+    }
+    
+    h2 {
+        font-size: 1.5em;
+    }
+    
+    p {
+        font-size: 16px;
+    }
+    
+    .contact {
+        margin-right: 10px;
+        margin-left: 10px;
+        padding: 20px 15px;
+    }
+    
+    .image-container {
+        height: 200px;
+    }
+    
+    .nav-bar-link,
+    .submenu-label {
+        padding: 12px 15px;
+        font-size: 16px;
+    }
+
+}
